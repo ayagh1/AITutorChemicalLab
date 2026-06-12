@@ -1,0 +1,4 @@
+repository "Rouen_replica 2026-05-20_09-21-55@Hochschule_Karlsruhe___Technik_und_Wirtschaft@cloud"
+  path "/"
+    br "/main"
+    co "/main"

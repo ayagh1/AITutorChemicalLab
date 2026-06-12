@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5720064905416497560
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5769590689569046656}
+  - component: {fileID: 2166081698470934036}
+  - component: {fileID: 7498359179905835321}
+  - component: {fileID: 6394328782632384379}
+  m_Layer: 0
+  m_Name: AITutor
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5769590689569046656
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5720064905416497560}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.8152, y: 0.05, z: 1.04438}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2166081698470934036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5720064905416497560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbdb494d6d11f9c4391f09ddecee858e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WhisperManager
+  apiKey: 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
+  recordKey: 32
+  maxRecordingSeconds: 10
+  tutorManager: {fileID: 7498359179905835321}
+--- !u!114 &7498359179905835321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5720064905416497560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfe45114beeeb454790993498894bf4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AITutorManager
+  serverUrl: http://localhost:5000/ask
+  whisperManager: {fileID: 0}
+  contextManager: {fileID: 6394328782632384379}
+  showDebugLogs: 0
+--- !u!114 &6394328782632384379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5720064905416497560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f29b604559586745afa5f799541ec4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContextManager
+  playerTransform: {fileID: 0}
+  currentLocation: main_lab
+  currentGazeTarget: none
+  currentProcedureStep: none
